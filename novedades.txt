@@ -1,2 +1,16 @@
-versión0.2.0
-Se agregaron las actualizaciones automáticas. Y las siguientes características.Características de esta nueva versión. Número uno.Narrar un audio. Número 2. Narrar un video. El funcionamiento lo van a encontrar en la sección tutorial y ayuda. 
+Versión 0.3.0
+
+Cambios
+- Cada función tiene ahora su propia pantalla y su propio botón Exportar. Se acabó el editor central: eliges la herramienta, eliges el audio, ajustas y exportas.
+- El menú principal es una lista de botones con nombres cortos, sin categorías ni encabezados.
+- Al terminar una exportación se abre un solo diálogo, con el reproductor dentro. Se corrigió el error por el que se acumulaban varios diálogos y había que cerrarlos uno por uno.
+- Los valores numéricos (tono, tempo, recortes, desvanecimientos, silencios, efectos, volúmenes, retardos y tiempo de las narraciones) ya no usan barras. Ahora tienen botones Disminuir y Aumentar y un botón para elegir el tamaño del incremento. Si mantienes presionado un botón, el valor se mueve diez pasos de golpe.
+
+Novedades
+- Imagen y audio a video: nuevo selector de formato (automático, YouTube horizontal, TikTok vertical o cuadrado) y de calidad (1080p, 720p, 480p o 360p).
+- Ducking con audio: la música baja sola cuando la voz habla y sube cuando calla.
+- Ducking en un video: lo mismo, usando el audio del propio video como voz.
+
+Eliminado
+- Los encabezados, las descripciones de los botones y el aviso de "gratuito y accesible".
+- Deshacer, rehacer y los avisos de cambios sin guardar, porque ya no hay un editor central.

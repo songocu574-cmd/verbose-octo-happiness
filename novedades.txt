@@ -1,1 +1,16 @@
+Editor Master 0.4.0
 
+NOVEDADES Y CORRECCIONES
+
+Importación de audio
+- Se mejoró el mensaje de importación, que ahora muestra «Importando archivo».
+- Se mantiene la barra de progreso para informar sobre el avance de la importación.
+
+Interfaz
+- Se corrigió el nombre de la opción «Cortar audio».
+- Se eliminaron botones innecesarios.
+- Se mejoró la organización de las opciones para facilitar el uso del complemento.
+
+Gracias por utilizar Editor Master.
+
+Comunidad de Accesibilidad y Desarrollo.
